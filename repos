@@ -1,0 +1,4 @@
+git submodule add https://github.com
+git submodule add https://github.com
+git commit -m "Agrega repositorios para Claude"
+git push
